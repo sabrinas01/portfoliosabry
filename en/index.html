@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Sabrina Sanso · Functional Analyst Portfolio</title>
+<meta name="description" content="Portfolio of Sabrina Sanso, Technical Functional Analyst and Scrum Master. Case studies, artifacts and way of working.">
+<meta name="theme-color" content="#2b2b2b">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="es" href="../">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Caveat:wght@500;700&display=swap">
+<link rel="preload" href="../assets/fonts/Fraunces-Soft50.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="#inicio">Sabrina Sanso</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#metodo">How I work</a>
+      <a href="#casos">Case studies</a>
+      <a href="#artefactos">Artifacts</a>
+      <a href="#trayectoria">Experience</a>
+      <a href="#contacto">Contact</a>
+      <a class="idioma" href="../" lang="es" hreflang="es">ES</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio" aria-labelledby="titulo-hero">
+  <div class="contenedor">
+    <div>
+      <span class="etiqueta">Portfolio · Technical Functional Analyst · Scrum Master</span>
+      <h1 id="titulo-hero">I am the <span class="resaltado">technical bridge</span> between the business and the development team.</h1>
+      <p class="bajada">I extract knowledge scattered across people and systems and turn it into functional documentation the team can consult and update. Here I show <span class="subrayado">how I do it</span>, with my own projects in production.</p>
+      <ul class="chips" aria-label="Key facts">
+        <li>4+ years as a Functional Analyst</li>
+        <li>SFPC certified, 2024</li>
+        <li>Computer Science degree in progress</li>
+      </ul>
+      <div class="botones">
+        <a class="boton primario" href="#casos">See case studies</a>
+        <a class="boton secundario" href="#contacto">Contact me</a>
+      </div>
+    </div>
+    <figure class="polaroid washi">
+      <img src="../assets/img/perfil-sabrina.webp" width="1344" height="1680" alt="Photo of Sabrina Sanso">
+      <figcaption>From San Juan, Argentina, to the world</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="metodo" aria-labelledby="titulo-metodo">
+  <div class="contenedor">
+    <span class="etiqueta"><span class="num">01</span>how I work</span>
+    <h2 id="titulo-metodo">How do I turn an idea into a working product?</h2>
+    <div class="libreta">
+      <ol class="pasos">
+        <li><strong>Discovery.</strong> I understand the business needs and the users' pain points.</li>
+        <li><strong>Definition and documentation.</strong> I turn the vision into clear user stories, precise acceptance criteria and a prioritized backlog.</li>
+        <li><strong>Prototyping and validation.</strong> I design the flows to make sure the solution is intuitive before development.</li>
+        <li><strong>Traceability.</strong> Every change is recorded in the PRD, the SRS and its user story, so nobody depends on "whoever remembers".</li>
+      </ol>
+    </div>
+    <div class="dos-caminos">
+      <div class="postit">
+        <h3>New projects</h3>
+        <p>I start from the idea: elicitation, PRD, requirements and prototypes before any code is written.</p>
+      </div>
+      <div class="postit menta">
+        <h3>Projects already in production</h3>
+        <p>I diagnose how the product works today and document its logic, so it no longer depends on one person.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="casos" aria-labelledby="titulo-casos">
+  <div class="contenedor">
+    <span class="etiqueta"><span class="num">02</span>case studies</span>
+    <h2 id="titulo-casos">My own projects, from idea to production</h2>
+    <p>Because of confidentiality agreements, I don't show work from previous employers. These cases are my own and are in production.</p>
+
+    <div class="casos">
+
+      <article class="caso washi" aria-labelledby="caso-1">
+        <div class="cabecera">
+          <h3 id="caso-1">Asistente de Sabry <span class="mano">(formerly Notion Flow Auditor)</span></h3>
+          <span class="sello">In production</span>
+        </div>
+        <p>A personal productivity, planning and well-being platform connected to Notion in real time. It works on desktop, phone and tablet, and is a complete functional analysis case study taken to production.</p>
+        <dl>
+          <dt>Problem</dt>
+          <dd>Daily operations were spread across many Notion databases, with no single view to plan the day.</dd>
+          <dt>My role</dt>
+          <dd>Functional analysis, specification, screen design, testing and end-to-end product management.</dd>
+          <dt>What I built</dt>
+          <dd>A PWA with 14 modules, Google sign-in plus PIN, offline mode and an automatic hourly backup.</dd>
+          <dt>How it is documented</dt>
+          <dd>No feature reaches code without a specification. An automated check blocks changes that don't update the PRD or the SRS.</dd>
+        </dl>
+        <ol class="flujo" aria-label="Lifecycle of each change">
+          <li>Functional analysis</li>
+          <li>Screen design</li>
+          <li>PRD and SRS</li>
+          <li>Code and tests</li>
+          <li>Documentation check</li>
+        </ol>
+        <div class="enlaces">
+          <a href="https://github.com/sabrinas01/AsistentedeSabry">View repository</a>
+          <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/PRD.md">Read the PRD</a>
+          <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/SRS.md">Read the SRS</a>
+        </div>
+      </article>
+
+      <article class="caso washi rosa" aria-labelledby="caso-2">
+        <div class="cabecera">
+          <h3 id="caso-2">My website as a freelance functional consultant</h3>
+          <span class="sello">In production</span>
+        </div>
+        <p>The landing page where I offer functional analysis services to software startups that are 1 to 3 years old. I rebuilt it from scratch in my own repository, starting from a first version made with Lovable.</p>
+        <dl>
+          <dt>Problem</dt>
+          <dd>The first version depended on a closed tool and didn't reflect how I work or who I speak to.</dd>
+          <dt>My role</dt>
+          <dd>Requirements elicitation, Lean PRD, user stories, up-front design of each screen and final validation.</dd>
+          <dt>Key decisions</dt>
+          <dd>A single contact channel (a 30-minute booking), no prices on the page, and no visual change without an approved design first.</dd>
+          <dt>Quality</dt>
+          <dd>WCAG 2.1 AA accessibility requirement, checked with axe-core with no violations in light and dark mode, and a Content Security Policy on every page.</dd>
+        </dl>
+        <ol class="flujo" aria-label="Project path">
+          <li>Elicitation</li>
+          <li>Lean PRD</li>
+          <li>User stories</li>
+          <li>Approved design</li>
+          <li>Published on GitHub Pages</li>
+        </ol>
+        <div class="enlaces">
+          <a href="https://sabrinas01.github.io/serviciosaf/">Visit the site</a>
+        </div>
+      </article>
+
+      <article class="caso washi" aria-labelledby="caso-3">
+        <div class="cabecera">
+          <h3 id="caso-3">Entrepreneur Suite</h3>
+          <span class="sello">Documentation in progress</span>
+        </div>
+        <p>A set of tools I use to run my business, including a content suite. It is in production and working, but it was built without documentation.</p>
+        <p>This case shows what I do with products in production: find out how they work today and document it. <span class="resaltado">I will publish it once the diagnosis is finished.</span></p>
+        <ol class="flujo" aria-label="Documentation plan">
+          <li>Requirements elicitation</li>
+          <li>Lean PRD</li>
+          <li>User stories</li>
+        </ol>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="artefactos" aria-labelledby="titulo-artefactos">
+  <div class="contenedor">
+    <span class="etiqueta"><span class="num">03</span>artifacts</span>
+    <h2 id="titulo-artefactos">What I deliver, with real examples</h2>
+    <p>Each card opens a public document from Asistente de Sabry (in Spanish).</p>
+    <div class="grilla-artefactos">
+      <div class="artefacto washi">
+        <h3>PRD</h3>
+        <p>Product vision, business rules, scope per module and version history.</p>
+        <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/PRD.md">Open PRD</a>
+      </div>
+      <div class="artefacto washi rosa">
+        <h3>SRS</h3>
+        <p>Numbered functional and non-functional requirements, with a synchronized change log.</p>
+        <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/SRS.md">Open SRS</a>
+      </div>
+      <div class="artefacto washi">
+        <h3>Flowcharts</h3>
+        <p>System flowcharts, in two versions that show how it evolved.</p>
+        <a href="https://github.com/sabrinas01/AsistentedeSabry/tree/main/Documentacion/Flujograma">View flowcharts</a>
+      </div>
+      <div class="artefacto washi rosa">
+        <h3>Design system</h3>
+        <p>Palette, typography and interface guidelines behind every screen.</p>
+        <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/DESIGN.md">Open design system</a>
+      </div>
+      <div class="artefacto washi">
+        <h3>Screen traceability</h3>
+        <p>Every designed screen, with its version and the code that implements it.</p>
+        <a href="https://github.com/sabrinas01/AsistentedeSabry/blob/main/Documentacion/HISTORIAL_MODIFICACIONES_STITCH.md">View history</a>
+      </div>
+      <div class="artefacto washi rosa">
+        <h3>User stories</h3>
+        <p>With acceptance criteria, Definition of Ready (DoR) and Definition of Done (DoD). I manage them in Notion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack" aria-labelledby="titulo-stack">
+  <div class="contenedor">
+    <span class="etiqueta"><span class="num">04</span>tools</span>
+    <h2 id="titulo-stack">My stack</h2>
+    <div class="grupo-stack">
+      <h3>Analysis and documentation</h3>
+      <ul class="stack">
+        <li>INVEST user stories</li><li>Acceptance criteria</li><li>BPMN</li><li>UML</li><li>Bizagi Modeler</li><li>Swagger</li><li>Confluence</li><li>Notion</li>
+      </ul>
+    </div>
+    <div class="grupo-stack">
+      <h3>Agile delivery and testing</h3>
+      <ul class="stack">
+        <li>Scrum</li><li>Kanban</li><li>Jira</li><li>Trello</li><li>UAT</li>
+      </ul>
+    </div>
+    <div class="grupo-stack">
+      <h3>Design, data and technical</h3>
+      <ul class="stack">
+        <li>Figma</li><li>FigJam</li><li>SQL</li><li>MySQL</li><li>GitHub</li><li>Python</li><li>Visual Studio Code</li><li>Google Workspace</li><li>Office 365</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="trayectoria" aria-labelledby="titulo-trayectoria">
+  <div class="contenedor">
+    <span class="etiqueta"><span class="num">05</span>experience</span>
+    <h2 id="titulo-trayectoria">4+ years in agile teams</h2>
+    <ol class="linea">
+      <li><span class="fecha">2021 – 2022</span><strong>Scrum Master and Functional Analyst · Education platform.</strong> I started as Scrum Master and moved into the Functional Analyst role.</li>
+      <li><span class="fecha">2022 – 2023</span><strong>Functional Analyst · Digital tourism product.</strong> I worked through the whole initial stage and part of development.</li>
+      <li><span class="fecha">2023 – 2025</span><strong>Functional Analyst · Post-implementation.</strong> I led the post-go-live stage: supporting users and handling incidents, bugs and improvement requests.</li>
+      <li><span class="fecha">Today</span><strong>Freelance functional consultant.</strong> I help startups with products in production document how they work inside.</li>
+    </ol>
+    <div class="formacion">
+      <div class="postit"><h3>Certification</h3><p>Scrum Foundation Professional Certificate (SFPC), 2024.</p></div>
+      <div class="postit menta"><h3>Education</h3><p>Bachelor's degree in Computer Science, Universidad Siglo 21, in progress.</p></div>
+      <div class="postit"><h3>Languages</h3><p>Spanish: native. English: technical documentation reading.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contacto" aria-labelledby="titulo-contacto">
+  <div class="contenedor">
+    <div class="postit washi">
+      <span class="mano">Let's talk</span>
+      <h2 id="titulo-contacto">Open to a team role and to freelance projects</h2>
+      <p>If you have a Functional Analyst opening or a product that needs documentation, write to me (Spanish preferred).</p>
+      <div class="botones">
+        <a class="boton primario" href="mailto:sanso.s@outlook.com">Send me an email</a>
+        <a class="boton secundario" href="https://www.linkedin.com/in/sabrinasanso/">LinkedIn</a>
+        <a class="boton secundario" href="https://sabrinas01.github.io/serviciosaf/">See my services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <span>© 2026 Sabrina Sanso · Technical Functional Analyst</span>
+    <span><a href="https://github.com/sabrinas01">GitHub</a> · <a href="https://www.instagram.com/bitacorait/">Instagram</a></span>
+  </div>
+</footer>
+</body>
+</html>
